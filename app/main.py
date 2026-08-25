@@ -39,9 +39,23 @@ if menu == "📊 System Dashboard & Metrics":
     st.header("📈 Architecture & Model Performance")
     
     col1, col2, col3 = st.columns(3)
-    col1.metric("Tier 1 Accuracy", "99.25%", "Normal vs Attack")
-    col2.metric("Tier 2 Accuracy", "81.04%", "9 Attack Classes")
-    col3.metric("System End-to-End Accuracy", "97.89%", "Full Pipeline")
+    col1.metric(
+    "Tier 1 Accuracy",
+    "See results/metrics/tier1_report.txt",
+    "Recomputed after retraining"
+    )
+
+    col2.metric(
+    "Tier 2 Accuracy",
+    "See results/metrics/tier2_report.txt",
+    "Recomputed after retraining"
+    )
+
+    col3.metric(
+    "System End-to-End Accuracy",
+    "See results/metrics/end_to_end_report.txt",
+    "Recomputed after retraining"
+    )
     
     st.divider()
     
