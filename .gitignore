@@ -1,0 +1,71 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Data directory (exclude heavy raw/processed data files)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained Model Binaries (exclude large joblib/pkl files)
+models/*.joblib
+models/*.pkl
+models/*.onnx
+!models/.gitkeep
+
+# Generated Outputs & Figures
+results/figures/*.png
+results/metrics/*.txt
+!results/figures/.gitkeep
+!results/metrics/.gitkeep
+
+# Streamlit Local Cache & Config
+.streamlit/
+*.log
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment variables & secrets
+.env
+.env.local
