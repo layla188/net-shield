@@ -1,0 +1,23 @@
+NETSHIELD END-TO-END EVALUATION
+==========================================
+
+Evaluation Set: Held-out Phase 5 test set
+Samples: 411883
+Overall Accuracy: 0.9832
+
+                precision    recall  f1-score   support
+
+      Analysis       0.14      0.09      0.11       455
+      Backdoor       0.25      0.17      0.20       440
+           DoS       0.23      0.30      0.26      1114
+      Exploits       0.79      0.84      0.82      5486
+       Fuzzers       0.57      0.55      0.56      4352
+       Generic       0.97      0.89      0.93      5118
+        Normal       1.00      1.00      1.00    391954
+Reconnaissance       0.90      0.78      0.84      2618
+     Shellcode       0.57      0.68      0.62       310
+         Worms       0.61      0.47      0.53        36
+
+      accuracy                           0.98    411883
+     macro avg       0.60      0.58      0.59    411883
+  weighted avg       0.98      0.98      0.98    411883

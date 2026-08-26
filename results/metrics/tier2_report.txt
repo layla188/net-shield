@@ -1,0 +1,27 @@
+
+==========================================
+TIER 2 MULTICLASS CLASSIFICATION METRICS
+==========================================
+
+Overall Accuracy : 0.8023 (80.23%)
+Macro F1-Score   : 0.5959
+Weighted F1-Score: 0.8039
+
+==========================================
+
+
+                precision    recall  f1-score   support
+
+      Analysis       0.28      0.22      0.25       455
+      Backdoor       0.26      0.17      0.20       440
+           DoS       0.23      0.30      0.26      1114
+      Exploits       0.82      0.86      0.84      5486
+       Fuzzers       0.82      0.91      0.86      4352
+       Generic       0.97      0.89      0.93      5118
+Reconnaissance       0.91      0.78      0.84      2618
+     Shellcode       0.63      0.70      0.66       310
+         Worms       0.59      0.47      0.52        36
+
+      accuracy                           0.80     19929
+     macro avg       0.61      0.59      0.60     19929
+  weighted avg       0.81      0.80      0.80     19929
