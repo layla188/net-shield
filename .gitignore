@@ -46,11 +46,6 @@ models/*.pkl
 models/*.onnx
 !models/.gitkeep
 
-# Generated Outputs & Figures
-results/figures/*.png
-results/metrics/*.txt
-!results/figures/.gitkeep
-!results/metrics/.gitkeep
 
 # Streamlit Local Cache & Config
 .streamlit/
