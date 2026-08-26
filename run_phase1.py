@@ -1,6 +1,4 @@
-from src.data_loader import verify_raw_files
+from src.data_loader import load_feature_names
 
 if __name__ == "__main__":
-    verify_raw_files("data/raw") 
-
-    
+    load_feature_names("data/raw/NUSW-NB15_features.csv")

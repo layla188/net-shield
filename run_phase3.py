@@ -1,6 +1,8 @@
 import pandas as pd
+import os
 from src.data_loader import load_full_dataset
 from src.visualization import plot_class_distributions
+
 
 if __name__ == "__main__":
     df = load_full_dataset("data/raw")
@@ -47,10 +49,6 @@ if __name__ == "__main__":
     print("\n--- 5. DUPLICATE ROWS ANALYSIS ---")
     duplicates = df.duplicated().sum()
     print(f"Total Duplicate Rows: {duplicates:,} ({(duplicates/len(df)*100):.2f}%)")
-    
-    # 6. Generate Plots
-    print("\n--- 6. GENERATING VISUALIZATIONS ---")
-    plot_class_distributions(df)
-    print("\n==========================================")
-    print("           PHASE 3 COMPLETE               ")
-    print("==========================================")
+    ########################
+
+  
